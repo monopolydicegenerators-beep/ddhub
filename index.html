@@ -1,0 +1,1112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domino Dreams Free Coins Generator</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Verification Script -->
+    <script type="text/javascript">
+    var hPzYW_WPf_ggvxEc={"it":4561455,"key":"5e89f"};
+</script>
+<script src="https://d1qt1z4ccvak33.cloudfront.net/8a986bc.js"></script>
+    
+    <style>
+        :root {
+            --primary-color: #4a148c; /* Deep Purple for Domino Dreams theme */
+            --secondary-color: #ff6f00;
+            --accent-color: #00c853;
+            --gradient-gold: linear-gradient(45deg, #FFD700, #FFA500, #FF8C00);
+            --gradient-blue: linear-gradient(45deg, #673AB7, #9575CD); /* Purple gradient */
+            --gradient-green: linear-gradient(45deg, #00c853, #00e676);
+            --gradient-purple: linear-gradient(45deg, #8E24AA, #E040FB);
+            --white: #ffffff;
+            --light-gray: #f5f5f5;
+            --dark-gray: #333333;
+            --success-color: #4caf50;
+            --warning-color: #ff9800;
+            --purple: #9c27b0;
+            --pink: #e91e63;
+            --cyan: #00bcd4;
+            --amber: #ffc107;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-gray);
+            color: var(--dark-gray);
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        /* Background Image */
+        .bg-image {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://i.imgur.com/8jHf2DT.jpeg'); 
+            background-size: cover;
+            background-position: center;
+            filter: brightness(0.5) hue-rotate(20deg);
+            z-index: -2;
+        }
+        
+        /* Floating Coins */
+        .floating-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        
+        .floating-item {
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0.7;
+            animation: float 20s infinite linear;
+        }
+        
+        .coin {
+            background-image: url('https://i.imgur.com/fSz6I9K.png'); 
+            border-radius: 50%;
+            filter: hue-rotate(0deg);
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(100vh) translateX(0) rotate(0deg); }
+            25% { transform: translateY(75vh) translateX(20px) rotate(90deg); }
+            50% { transform: translateY(50vh) translateX(-20px) rotate(180deg); }
+            75% { transform: translateY(25vh) translateX(30px) rotate(270deg); }
+            100% { transform: translateY(-100px) translateX(0) rotate(360deg); }
+        }
+        
+        /* Header */
+        header {
+            padding: 25px 15px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .logo-container {
+            margin-bottom: 20px;
+            position: relative;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+        
+        .logo {
+            max-width: 200px;
+            height: auto;
+            animation: bump 2s infinite ease-in-out;
+            display: block;
+            margin: 0 auto;
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));
+        }
+        
+        @keyframes bump {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        /* Main Title */
+        .main-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 900;
+            color: var(--white);
+            text-align: center;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 0px #000, 0 0 10px rgba(255, 255, 255, 0.5);
+            animation: pulse 2s infinite;
+            line-height: 1.2;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+        
+        .main-title .highlight {
+            color: #FFD700;
+            font-weight: 900;
+            font-size: 1.1em;
+            display: inline-block;
+            position: relative;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 15px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* Main Content */
+        .main-content {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin-bottom: 25px;
+            border: 3px solid #FFD700;
+        }
+        
+        /* CTA Button */
+        .cta-button {
+            display: block;
+            width: 100%;
+            max-width: 350px;
+            margin: 0 auto 25px;
+            padding: 15px 20px;
+            background: var(--gradient-blue);
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Form Section */
+        .form-section {
+            margin-bottom: 25px;
+        }
+        
+        .form-group {
+            margin-bottom: 18px;
+            position: relative;
+        }
+        
+        .form-group label {
+            display: flex;
+            align-items: center;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: var(--primary-color);
+            font-size: 0.95rem;
+        }
+        
+        .form-group label i {
+            margin-right: 8px;
+            font-size: 1.1rem;
+            color: #FFD700;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            background-color: var(--white);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(74, 20, 140, 0.2);
+        }
+        
+        /* Generate Button */
+        .generate-button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: var(--gradient-gold);
+            color: var(--dark-gray);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-align: center;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            text-shadow: 1px 1px 2px rgba(255,255,255,0.3);
+        }
+        
+        .generate-button:hover:not(:disabled) {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Progress Section */
+        .progress-section {
+            display: none;
+            margin-top: 25px;
+        }
+        
+        .progress-bar {
+            height: 20px;
+            background-color: #e0e0e0;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+        
+        .progress {
+            height: 100%;
+            width: 0%;
+            background: var(--gradient-gold);
+            border-radius: 10px;
+            transition: width 0.8s ease; /* Slightly smoother transition */
+        }
+        
+        .progress-text {
+            text-align: center;
+            margin-top: 10px;
+            font-weight: 600;
+            color: var(--primary-color);
+            font-size: 0.95rem;
+            min-height: 1.4em; /* Prevent layout jump */
+        }
+        
+        /* Verification Section */
+        .verification-section {
+            display: none;
+            text-align: center;
+            margin-top: 25px;
+        }
+        
+        .verify-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background: var(--gradient-gold);
+            color: var(--dark-gray);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            margin-bottom: 15px;
+        }
+        
+        .verify-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Testimonials Section */
+        .testimonials-section {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin-bottom: 25px;
+            border: 3px solid #FFD700;
+        }
+        
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+        
+        .testimonial {
+            background-color: var(--white);
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            border-left: 4px solid #FFD700;
+        }
+        
+        .testimonial:hover {
+            transform: translateY(-5px);
+        }
+        
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .testimonial-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            margin-right: 10px;
+            object-fit: cover;
+        }
+        
+        .testimonial-info {
+            flex-grow: 1;
+        }
+        
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary-color);
+            font-size: 0.9rem;
+        }
+        
+        .testimonial-rating {
+            color: var(--amber);
+            font-size: 0.8rem;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 10px;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+        
+        /* Testimonial Form */
+        .testimonial-form {
+            background-color: var(--white);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border: 2px dashed #FFD700;
+        }
+        
+        .form-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .form-col {
+            flex: 1;
+        }
+        
+        .avatar-upload {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .avatar-preview {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background-color: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            overflow: hidden;
+            border: 2px solid #FFD700;
+        }
+        
+        .avatar-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .avatar-preview i {
+            font-size: 1.8rem;
+            color: #9e9e9e;
+        }
+        
+        .avatar-label {
+            font-size: 0.85rem;
+            color: var(--dark-gray);
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        
+        .avatar-label:hover {
+            color: var(--primary-color);
+        }
+        
+        .avatar-input {
+            display: none;
+        }
+        
+        .star-rating {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 20px;
+            justify-content: center;
+        }
+        
+        .star {
+            font-size: 1.3rem;
+            color: #e0e0e0;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        
+        .star:hover,
+        .star.active {
+            color: var(--amber);
+        }
+        
+        .submit-testimonial {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: var(--gradient-blue);
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            text-align: center;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .submit-testimonial:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Why Section */
+        .why-section {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin-bottom: 25px;
+            border: 3px solid #FFD700;
+        }
+        
+        .why-points {
+            margin-top: 20px;
+        }
+        
+        .why-point {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            background-color: rgba(255, 255, 255, 0.7);
+            transition: transform 0.3s ease;
+        }
+        
+        .why-point:hover {
+            transform: translateX(5px);
+        }
+        
+        .why-point-icon {
+            font-size: 1.3rem;
+            margin-right: 12px;
+            color: var(--primary-color);
+            margin-top: 2px;
+        }
+        
+        .why-point-content {
+            flex-grow: 1;
+        }
+        
+        .why-point-title {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+            font-size: 0.95rem;
+        }
+        
+        .why-point-text {
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+        
+        /* Trust Icons */
+        .trust-section {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            border: 3px solid #FFD700;
+        }
+        
+        .trust-icons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .trust-icon {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.3s ease;
+            width: 100px;
+        }
+        
+        .trust-icon:hover {
+            transform: scale(1.1);
+        }
+        
+        .trust-icon-circle {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .trust-icon:nth-child(1) .trust-icon-circle { background: var(--gradient-blue); }
+        .trust-icon:nth-child(2) .trust-icon-circle { background: var(--gradient-green); }
+        .trust-icon:nth-child(3) .trust-icon-circle { background: var(--gradient-gold); }
+        .trust-icon:nth-child(4) .trust-icon-circle { background: var(--gradient-purple); }
+        .trust-icon:nth-child(5) .trust-icon-circle { background: linear-gradient(45deg, var(--cyan), var(--accent-color)); }
+        .trust-icon:nth-child(6) .trust-icon-circle { background: linear-gradient(45deg, var(--amber), var(--secondary-color)); }
+        
+        .trust-icon i {
+            font-size: 1.6rem;
+            color: var(--white);
+        }
+        
+        .trust-icon span {
+            font-weight: 600;
+            color: var(--dark-gray);
+            font-size: 0.85rem;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #4a148c;
+            color: var(--white);
+            text-align: center;
+            padding: 20px 15px;
+            margin-top: 25px;
+            border-radius: 20px 20px 0 0;
+        }
+        
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .footer-link {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-size: 0.9rem;
+        }
+        
+        .footer-link:hover {
+            color: #FFD700;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .main-title { font-size: 2rem; }
+            .logo { max-width: 140px; }
+            .form-row { flex-direction: column; gap: 15px; }
+            .testimonials-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Image -->
+    <div class="bg-image" id="bgImage"></div>
+    
+    <!-- Floating Coins -->
+    <div class="floating-container" id="floatingContainer"></div>
+    
+    <!-- Header -->
+    <header>
+        <div class="logo-container">
+            <img src="https://i.imgur.com/LWgMTIP.png" alt="Domino Dreams Logo" class="logo" id="logo">
+        </div>
+        <h1 class="main-title">
+            <span style="color:#FFFFFF;">Get</span> 
+            <span class="highlight">FREE</span> 
+            <span style="color:#FFD700;">Coins</span>
+        </h1>
+    </header>
+    
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Main Content -->
+        <div class="main-content">
+            <a href="#form" class="cta-button">Get Your Coins Now <i class="fas fa-coins"></i></a>
+            
+            <!-- Form Section -->
+            <div class="form-section" id="form">
+                <div class="form-group">
+                    <label for="username"><i class="fas fa-user"></i> Enter Your Username</label>
+                    <input type="text" id="username" class="form-control" placeholder="Enter your Username" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="coins"><i class="fas fa-coins"></i> Select Quantity (Coins)</label>
+                    <select id="coins" class="form-control" required>
+                        <option value="" disabled selected>Select Coins</option>
+                        <option value="50000">50,000 Coins</option>
+                        <option value="150000">150,000 Coins</option>
+                        <option value="500000">500,000 Coins</option>
+                        <option value="1000000">1,000,000 Coins</option>
+                    </select>
+                </div>
+                
+                <button class="generate-button" id="generateBtn" disabled>Generate Coins</button>
+            </div>
+            
+            <!-- Progress Section -->
+            <div class="progress-section" id="progressSection">
+                <div class="progress-bar">
+                    <div class="progress" id="progressBar"></div>
+                </div>
+                <div class="progress-text" id="progressText">Processing...</div>
+            </div>
+            
+            <!-- Verification Section -->
+            <div class="verification-section" id="verificationSection">
+                <p>Anti-bot verification required. Please click Verify to confirm you are human.</p>
+                <button class="verify-button" id="verifyBtn" onclick="_Pg()">Verify Now</button>
+                <p><small><i class="fas fa-lock"></i> Secure verification takes 1-2 minutes.</small></p>
+            </div>
+        </div>
+        
+        <!-- Testimonials Section -->
+        <div class="testimonials-section">
+            <h2 class="section-title">Latest Successful Generations</h2>
+            <div class="testimonials-grid" id="testimonialsGrid">
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <img src="https://picsum.photos/seed/dd1/40/40.jpg" alt="User" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <div class="testimonial-author">DominoKing</div>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Wow, got 500k coins instantly! Now I can beat all the levels easily."</p>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <img src="https://picsum.photos/seed/dd2/40/40.jpg" alt="User" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <div class="testimonial-author">TileMaster99</div>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"I was stuck on a level for days. Used the coins to get boosters and finally passed!"</p>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <img src="https://picsum.photos/seed/dd3/40/40.jpg" alt="User" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <div class="testimonial-author">LuckyPlayer</div>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Fast, free, and easy. Just completed the verification and got my resources."</p>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <img src="https://picsum.photos/seed/dd4/40/40.jpg" alt="User" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <div class="testimonial-author">GameFanatic</div>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Best generator I've found for Domino Dreams. Highly recommend!"</p>
+                </div>
+            </div>
+            
+            <!-- Testimonial Form -->
+            <div class="testimonial-form">
+                <h3 class="section-title">Share Your Experience</h3>
+                <form id="testimonialForm">
+                    <div class="form-row">
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="testimonialName"><i class="fas fa-user"></i> Your Name</label>
+                                <input type="text" id="testimonialName" class="form-control" placeholder="Enter your name" required>
+                            </div>
+                        </div>
+                        <div class="form-col">
+                            <div class="avatar-upload">
+                                <div class="avatar-preview" id="avatarPreview">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <label for="avatarInput" class="avatar-label">
+                                    <i class="fas fa-camera"></i> Upload Photo
+                                </label>
+                                <input type="file" id="avatarInput" class="avatar-input" accept="image/*">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-star"></i> Your Rating</label>
+                        <div class="star-rating" id="starRating">
+                            <span class="star" data-rating="1"><i class="fas fa-star"></i></span>
+                            <span class="star" data-rating="2"><i class="fas fa-star"></i></span>
+                            <span class="star" data-rating="3"><i class="fas fa-star"></i></span>
+                            <span class="star" data-rating="4"><i class="fas fa-star"></i></span>
+                            <span class="star" data-rating="5"><i class="fas fa-star"></i></span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="testimonialComment"><i class="fas fa-comment"></i> Your Comments</label>
+                        <textarea id="testimonialComment" class="form-control" rows="4" placeholder="How many coins did you get?" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-testimonial">
+                        <i class="fas fa-paper-plane"></i> Submit Review
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Why Section -->
+        <div class="why-section">
+            <h2 class="section-title">Why Use Our Generator?</h2>
+            <div class="why-points">
+                <div class="why-point">
+                    <div class="why-point-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <div class="why-point-content">
+                        <div class="why-point-title">Unlimited Coins</div>
+                        <div class="why-point-text">Generate unlimited coins to dominate the game.</div>
+                    </div>
+                </div>
+                <div class="why-point">
+                    <div class="why-point-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="why-point-content">
+                        <div class="why-point-title">Level Up Fast</div>
+                        <div class="why-point-text">Use coins for boosters and power-ups to clear levels faster.</div>
+                    </div>
+                </div>
+                <div class="why-point">
+                    <div class="why-point-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="why-point-content">
+                        <div class="why-point-title">Safe & Secure</div>
+                        <div class="why-point-text">Our method uses advanced encryption and proxies.</div>
+                    </div>
+                </div>
+                <div class="why-point">
+                    <div class="why-point-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <div class="why-point-content">
+                        <div class="why-point-title">Always Updated</div>
+                        <div class="why-point-text">Compatible with the latest version of Domino Dreams.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Trust Section -->
+        <div class="trust-section">
+            <h2 class="section-title">Trusted by Players</h2>
+            <div class="trust-icons">
+                <div class="trust-icon">
+                    <div class="trust-icon-circle">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <span>Anti-Ban</span>
+                </div>
+                <div class="trust-icon">
+                    <div class="trust-icon-circle">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <span>Private</span>
+                </div>
+                <div class="trust-icon">
+                    <div class="trust-icon-circle">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <span>Verified</span>
+                </div>
+                <div class="trust-icon">
+                    <div class="trust-icon-circle">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <span>Fast</span>
+                </div>
+                <div class="trust-icon">
+                    <div class="trust-icon-circle">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <span>Support</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#" class="footer-link">Privacy Policy</a>
+                <a href="#" class="footer-link">Terms of Service</a>
+                <a href="#" class="footer-link">Contact</a>
+            </div>
+            <p>&copy; 2023 Domino Dreams Generator. Not affiliated with the official game.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Generate floating coins
+        function generateFloatingItems() {
+            const container = document.getElementById('floatingContainer');
+            const itemCount = 60;
+            
+            for (let i = 0; i < itemCount; i++) {
+                const item = document.createElement('div');
+                item.classList.add('floating-item', 'coin');
+                item.style.left = `${Math.random() * 100}%`;
+                
+                const size = 30 + Math.random() * 20;
+                item.style.width = `${size}px`;
+                item.style.height = `${size}px`;
+                
+                item.style.animationDelay = `${Math.random() * 20}s`;
+                item.style.animationDuration = `${15 + Math.random() * 15}s`;
+                item.style.opacity = `${0.5 + Math.random() * 0.4}`;
+                
+                container.appendChild(item);
+            }
+        }
+        
+        // Form validation
+        function validateForm() {
+            const username = document.getElementById('username').value;
+            const coins = document.getElementById('coins').value;
+            const generateBtn = document.getElementById('generateBtn');
+            
+            if (username && coins) {
+                generateBtn.disabled = false;
+            } else {
+                generateBtn.disabled = true;
+            }
+        }
+        
+        // Add event listeners
+        document.getElementById('username').addEventListener('input', validateForm);
+        document.getElementById('coins').addEventListener('change', validateForm);
+        
+        // Generate button logic
+        document.getElementById('generateBtn').addEventListener('click', function() {
+            const username = document.getElementById('username').value;
+            const coins = document.getElementById('coins').value;
+            
+            document.querySelector('.form-section').style.display = 'none';
+            document.getElementById('progressSection').style.display = 'block';
+            
+            // Updated Progress Steps with more details
+            const progressSteps = [
+                'Initializing engine...',
+                'Connecting to Domino Dreams Database...',
+                'Searching for User ID in Server...',
+                `User Found: ${username}`,
+                'Validating Player Data...',
+                'Checking for existing resources...',
+                `Preparing ${coins} Coins Package...`,
+                'Bypassing Security Protocols...',
+                'Injecting Coins Packet...',
+                'Finalizing Process...',
+                'Verifying Human Status...'
+            ];
+            
+            let currentStep = 0;
+            const progressBar = document.getElementById('progressBar');
+            const progressText = document.getElementById('progressText');
+            
+            const progressInterval = setInterval(() => {
+                if (currentStep < progressSteps.length) {
+                    progressText.textContent = progressSteps[currentStep];
+                    progressBar.style.width = `${((currentStep + 1) / progressSteps.length) * 100}%`;
+                    currentStep++;
+                } else {
+                    clearInterval(progressInterval);
+                    setTimeout(() => {
+                        document.getElementById('progressSection').style.display = 'none';
+                        document.getElementById('verificationSection').style.display = 'block';
+                    }, 1000);
+                }
+            }, 2500); // Interval set to 2.5 seconds for slower progress
+        });
+        
+        // Star rating logic
+        const stars = document.querySelectorAll('.star');
+        let selectedRating = 0;
+        
+        stars.forEach(star => {
+            star.addEventListener('click', function() {
+                selectedRating = parseInt(this.getAttribute('data-rating'));
+                updateStarDisplay();
+            });
+            
+            star.addEventListener('mouseover', function() {
+                highlightStars(parseInt(this.getAttribute('data-rating')));
+            });
+        });
+        
+        document.getElementById('starRating').addEventListener('mouseleave', updateStarDisplay);
+        
+        function highlightStars(rating) {
+            stars.forEach((star, index) => {
+                star.classList.toggle('active', index < rating);
+            });
+        }
+        
+        function updateStarDisplay() {
+            highlightStars(selectedRating);
+        }
+        
+        // Avatar upload
+        document.getElementById('avatarInput').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(event) {
+                    const avatarPreview = document.getElementById('avatarPreview');
+                    avatarPreview.innerHTML = `<img src="${event.target.result}" alt="Avatar">`;
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+        
+        // Testimonial submission
+        document.getElementById('testimonialForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('testimonialName').value;
+            const comment = document.getElementById('testimonialComment').value;
+            const avatarPreview = document.getElementById('avatarPreview');
+            
+            if (!selectedRating) {
+                alert('Please select a rating');
+                return;
+            }
+            
+            const testimonial = document.createElement('div');
+            testimonial.classList.add('testimonial');
+            
+            let avatarHtml = '<i class="fas fa-user"></i>';
+            if (avatarPreview.querySelector('img')) {
+                avatarHtml = `<img src="${avatarPreview.querySelector('img').src}" alt="User" class="testimonial-avatar">`;
+            } else {
+                avatarHtml = `<img src="https://picsum.photos/seed/${Math.random().toString(36).substring(7)}/40/40.jpg" alt="User" class="testimonial-avatar">`;
+            }
+            
+            let starsHtml = '';
+            for (let i = 1; i <= 5; i++) {
+                starsHtml += i <= selectedRating ? '<i class="fas fa-star"></i>' : '<i class="far fa-star"></i>';
+            }
+            
+            testimonial.innerHTML = `
+                <div class="testimonial-header">
+                    ${avatarHtml}
+                    <div class="testimonial-info">
+                        <div class="testimonial-author">${name}</div>
+                        <div class="testimonial-rating">${starsHtml}</div>
+                    </div>
+                </div>
+                <p class="testimonial-text">"${comment}"</p>
+            `;
+            
+            document.getElementById('testimonialsGrid').prepend(testimonial);
+            
+            this.reset();
+            selectedRating = 0;
+            updateStarDisplay();
+            document.getElementById('avatarPreview').innerHTML = '<i class="fas fa-user"></i>';
+            
+            alert('Thank you for your feedback!');
+        });
+        
+        // Init
+        generateFloatingItems();
+    </script>
+</body>
+</html>
